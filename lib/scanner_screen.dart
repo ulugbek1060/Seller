@@ -4,7 +4,6 @@ import 'package:mobile_scanner/mobile_scanner.dart';
 import 'app_theme.dart';
 
 class ScannerScreen extends StatefulWidget {
-  /// If true, pops the route with the scanned value instead of showing the result panel.
   final bool returnResult;
 
   const ScannerScreen({super.key, this.returnResult = false});
