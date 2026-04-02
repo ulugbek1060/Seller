@@ -51,6 +51,16 @@ Mijoz: Vali Toshmatov
 Telefon: +998901234567
 ```
 
+## Screenshots
+
+<div align="center">
+  <img src="preview/screen_1.jpg" width="220" alt="Screenshot 1" />
+  &nbsp;
+  <img src="preview/screen_2.jpg" width="220" alt="Screenshot 2" />
+  &nbsp;
+  <img src="preview/screen_3.jpg" width="220" alt="Screenshot 3" />
+</div>
+
 ## Tech stack
 
 - **Flutter** — cross-platform UI
